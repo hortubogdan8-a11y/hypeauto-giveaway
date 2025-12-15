@@ -1,0 +1,84 @@
+/* Container quiz */
+.hag-quiz {
+  margin: 16px 0;
+}
+
+/* Question text */
+.hag-quiz-title {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.hag-quiz-question {
+  margin-bottom: 14px;
+  color: #cbd5f5;
+}
+
+/* Answers row */
+.hag-quiz-answers {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Card answer */
+.hag-quiz-card {
+  flex: 1;
+  min-width: 120px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 2px solid #1f2937;      /* dark border */
+  background: #020617;            /* dark card */
+  color: #e5e7eb;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+/* Hide radio */
+.hag-quiz-card input {
+  display: none;
+}
+
+/* Hover */
+.hag-quiz-card:hover {
+  border-color: #334155;
+  background: #020617;
+}
+
+/* Selected (before submit) */
+.hag-quiz-card.selected {
+  border-color: #0ea5e9;           /* neon blue */
+  box-shadow: 0 0 0 1px rgba(14,165,233,.4);
+}
+
+/* Correct answer */
+.hag-quiz-card.correct {
+  border-color: #22c55e;
+  background: rgba(34,197,94,.08);
+  box-shadow: 0 0 0 1px rgba(34,197,94,.4);
+}
+
+/* Wrong answer */
+.hag-quiz-card.wrong {
+  border-color: #ef4444;
+  background: rgba(239,68,68,.08);
+  box-shadow: 0 0 0 1px rgba(239,68,68,.4);
+}
+
+/* Helper text */
+.hag-quiz-note {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .hag-quiz-answers {
+    flex-direction: column;
+  }
+}

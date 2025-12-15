@@ -1,0 +1,257 @@
+:root{
+  --hag-bg:#070b14;
+  --hag-card: rgba(47,123,255,.08);
+  --hag-stroke: rgba(47,123,255,.35);
+  --hag-blue:#2f7bff;
+  --hag-glow:#4da3ff;
+  --hag-txt:#ffffff;
+  --hag-muted: rgba(255,255,255,.78);
+}
+
+/* =====================
+   BASE
+   ===================== */
+.hag-card{
+  background: var(--hag-card);
+  border: 1px solid var(--hag-stroke);
+  border-radius: 16px;
+}
+
+/* =====================
+   COUNTDOWN / LIVE DRAW
+   ===================== */
+.hag-countdown-wrap{
+  margin: 14px 0 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.hag-line{
+  color: var(--hag-txt);
+  display:flex;
+  align-items:center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.hag-line .hag-label{ color: var(--hag-muted); font-weight: 600; }
+.hag-line .hag-value{ font-weight: 700; }
+
+.hag-emoji{
+  filter: drop-shadow(0 0 10px rgba(77,163,255,.35));
+}
+
+.hag-countdown-card{
+  padding: 12px;
+}
+
+.hag-countdown-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.hag-ct-item{
+  text-align:center;
+  padding: 10px 8px;
+  border-radius: 14px;
+  background: rgba(7,11,20,.45);
+  border: 1px solid rgba(47,123,255,.18);
+}
+
+.hag-ct-num{
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--hag-txt);
+}
+
+.hag-ct-lbl{
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--hag-muted);
+}
+
+.hag-live-draw-btn{
+  display:inline-flex;
+  align-items:center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(180deg, var(--hag-blue), rgba(47,123,255,.75));
+  border: 1px solid rgba(77,163,255,.6);
+  box-shadow: 0 0 22px rgba(47,123,255,.45);
+  font-weight: 800;
+}
+
+.hag-live-dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #3cff6f;
+  box-shadow: 0 0 18px rgba(60,255,111,.8);
+}
+
+/* =====================
+   INFO STRIP – PE RÂND
+   ===================== */
+.hag-info-strip{
+  margin: 10px 0;
+  display:flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--hag-muted);
+}
+
+/* =====================
+   FREE POSTAL – PILL
+   ===================== */
+a[href*="postal"]{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 14px;
+  border-radius:999px;
+  border:1px dashed rgba(47,123,255,.55);
+  color: var(--hag-blue);
+  font-size:13px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+a[href*="postal"] + a[href*="postal"]{
+  display:none !important;
+}
+
+/* =====================
+   PROGRESS BAR
+   ===================== */
+.hag-progress{
+  padding: 12px;
+}
+
+.hag-progress-top{
+  margin-bottom: 8px;
+  color: var(--hag-txt);
+  font-size: 14px;
+}
+
+.hag-bar{
+  height: 9px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(7,11,20,.55);
+  border: 1px solid rgba(47,123,255,.18);
+}
+
+.hag-bar span{
+  display:block;
+  height:100%;
+  background: linear-gradient(90deg, var(--hag-blue), var(--hag-glow));
+  box-shadow: 0 0 20px rgba(77,163,255,.35);
+}
+
+/* =====================================================
+   SLIDER + BUTON (FĂRĂ CARD)
+   ===================================================== */
+
+/* ascundem UI Woo default */
+form.cart .quantity,
+form.cart .single_add_to_cart_button{
+  display:none !important;
+}
+
+/* wrapper simplu */
+.hag-ticket-ui{
+  margin-top: 14px;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+/* rând slider */
+.hag-ticket-row{
+  display:flex;
+  align-items:center;
+  gap: 8px;
+}
+
+/* +/- curate */
+.hag-ticket-minus,
+.hag-ticket-plus{
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px solid rgba(47,123,255,.45);
+  background: rgba(7,11,20,.6);
+  color: var(--hag-blue);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* slider shell */
+.hag-ticket-slider-shell{
+  position: relative;
+  flex:1;
+}
+
+/* slider – track TRANSPARENT */
+.hag-ticket-slider{
+  -webkit-appearance:none;
+  width:100%;
+  height:6px;
+  background: transparent;
+  outline:none;
+}
+
+.hag-ticket-slider::-webkit-slider-thumb{
+  -webkit-appearance:none;
+  width:16px;
+  height:16px;
+  border-radius:50%;
+  background: var(--hag-blue);
+  box-shadow: 0 0 14px rgba(77,163,255,.8);
+  cursor:pointer;
+}
+
+/* fill unic */
+.hag-ticket-fill{
+  position:absolute;
+  left:0;
+  top:50%;
+  height:6px;
+  border-radius:999px;
+  background: linear-gradient(90deg, var(--hag-blue), var(--hag-glow));
+  transform: translateY(-50%);
+  pointer-events:none;
+  width:0%;
+}
+
+/* tooltip */
+.hag-ticket-tooltip{
+  position:absolute;
+  top:-30px;
+  transform: translateX(-50%);
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  background: #000;
+  color:#fff;
+  white-space:nowrap;
+}
+
+/* buton FINAL – BLUE */
+.hag-participate-btn{
+  margin-top: 14px;
+  width:100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(77,163,255,.6);
+  background: linear-gradient(180deg, var(--hag-blue), rgba(47,123,255,.75));
+  color:#fff;
+  font-size: 16px;
+  font-weight: 900;
+  cursor:pointer;
+  box-shadow: 0 0 18px rgba(77,163,255,.45);
+}

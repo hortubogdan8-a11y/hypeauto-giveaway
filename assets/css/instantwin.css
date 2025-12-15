@@ -1,0 +1,87 @@
+/* Instant Win container */
+.hag-instantwin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Card */
+.hag-iw-card {
+  background: #111827; /* dark blue-black */
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Header */
+.hag-iw-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 18px;
+  cursor: pointer;
+}
+
+.hag-iw-header strong {
+  font-size: 16px;
+  color: #e5e7eb;
+}
+
+/* Badge */
+.hag-iw-badge {
+  background: #0ea5e9; /* blue neon */
+  color: #020617;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Body (accordion) */
+.hag-iw-body {
+  display: none;
+  padding: 16px 18px;
+  border-top: 1px solid #1f2937;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* Active */
+.hag-iw-card.active .hag-iw-body {
+  display: block;
+}
+
+/* Hover */
+.hag-iw-header:hover {
+  background: #020617;
+}
+.hag-iw-card {
+  display:flex;
+  gap:14px;
+  background:#0b1220;
+  border-radius:14px;
+  padding:14px;
+  margin-bottom:12px;
+}
+
+.hag-iw-left img {
+  width:56px;
+  height:56px;
+  border-radius:10px;
+  object-fit:cover;
+}
+
+.hag-iw-icon {
+  width:56px;
+  height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:26px;
+  background:#111827;
+  border-radius:10px;
+}
+
+.hag-iw-right {
+  flex:1;
+}
